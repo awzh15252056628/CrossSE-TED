@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Conserved changes across developmental stages</title>
+  <desc id="desc">Shared upregulated and downregulated orthogroups across four transitions.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#ffffff" rx="0"/>
+  <rect x="44" y="35" width="8" height="36" fill="#007e70" rx="3"/>
+  <text x="69" y="66" font-size="38" fill="#152840" font-weight="700" text-anchor="start">Conserved changes across developmental stages</text>
+  <text x="45" y="109" font-size="24" fill="#435b71" font-weight="400" text-anchor="start">Orthogroups with the same direction of change in Cm, Lc and Vv</text>
+  <text x="45" y="168" font-size="22" fill="#435b71" font-weight="700" text-anchor="start">Transition</text>
+  <text x="244" y="168" font-size="22" fill="#435b71" font-weight="700" text-anchor="start">Shared orthogroups</text>
+  <text x="650" y="168" font-size="22" fill="#bd4438" font-weight="700" text-anchor="middle">Up</text>
+  <text x="726" y="168" font-size="22" fill="#2867a7" font-weight="700" text-anchor="middle">Down</text>
+  <text x="810" y="168" font-size="22" fill="#152840" font-weight="700" text-anchor="middle">Total</text>
+  <text x="877" y="168" font-size="22" fill="#435b71" font-weight="700" text-anchor="start">Biological process</text>
+  <rect x="45" y="184" width="1110" height="2" fill="#d7e2e9" rx="0"/>
+  <text x="45" y="232" font-size="25" fill="#152840" font-weight="700" text-anchor="start">Cal → Glo</text>
+  <rect x="244" y="208" width="352.8" height="30" fill="#edf3f6" rx="0"/>
+  <rect x="244" y="208" width="179.2" height="30" fill="#bd4438" rx="0"/>
+  <rect x="423.2" y="208" width="39.2" height="30" fill="#2867a7" rx="0"/>
+  <text x="650" y="232" font-size="27" fill="#bd4438" font-weight="700" text-anchor="middle">32</text>
+  <text x="726" y="232" font-size="27" fill="#2867a7" font-weight="700" text-anchor="middle">7</text>
+  <text x="810" y="232" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">39</text>
+  <text x="877" y="219" font-size="21" fill="#152840" font-weight="400" text-anchor="start">TF-driven embryogenic</text>
+  <text x="877" y="245" font-size="21" fill="#152840" font-weight="400" text-anchor="start">reprogramming</text>
+  <rect x="45" y="265" width="1110" height="1.5" fill="#d7e2e9" rx="0"/>
+  <text x="45" y="316" font-size="25" fill="#152840" font-weight="700" text-anchor="start">Glo → Hrt</text>
+  <rect x="244" y="292" width="352.8" height="30" fill="#edf3f6" rx="0"/>
+  <rect x="244" y="292" width="285.6" height="30" fill="#bd4438" rx="0"/>
+  <rect x="529.6" y="292" width="67.2" height="30" fill="#2867a7" rx="0"/>
+  <text x="650" y="316" font-size="27" fill="#bd4438" font-weight="700" text-anchor="middle">51</text>
+  <text x="726" y="316" font-size="27" fill="#2867a7" font-weight="700" text-anchor="middle">12</text>
+  <text x="810" y="316" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">63</text>
+  <text x="877" y="303" font-size="21" fill="#152840" font-weight="400" text-anchor="start">Organ primordium formation</text>
+  <text x="877" y="329" font-size="21" fill="#152840" font-weight="400" text-anchor="start">and hormone regulation</text>
+  <rect x="45" y="349" width="1110" height="1.5" fill="#d7e2e9" rx="0"/>
+  <text x="45" y="400" font-size="25" fill="#152840" font-weight="700" text-anchor="start">Hrt → Tor</text>
+  <rect x="244" y="376" width="352.8" height="30" fill="#edf3f6" rx="0"/>
+  <rect x="244" y="376" width="22.4" height="30" fill="#bd4438" rx="0"/>
+  <rect x="266.4" y="376" width="33.6" height="30" fill="#2867a7" rx="0"/>
+  <text x="650" y="400" font-size="27" fill="#bd4438" font-weight="700" text-anchor="middle">4</text>
+  <text x="726" y="400" font-size="27" fill="#2867a7" font-weight="700" text-anchor="middle">6</text>
+  <text x="810" y="400" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">10</text>
+  <text x="877" y="387" font-size="21" fill="#152840" font-weight="400" text-anchor="start">Maintenance and</text>
+  <text x="877" y="413" font-size="21" fill="#152840" font-weight="400" text-anchor="start">cell expansion</text>
+  <rect x="45" y="433" width="1110" height="1.5" fill="#d7e2e9" rx="0"/>
+  <text x="45" y="484" font-size="25" fill="#152840" font-weight="700" text-anchor="start">Tor → Cot</text>
+  <rect x="244" y="460" width="352.8" height="30" fill="#edf3f6" rx="0"/>
+  <rect x="244" y="460" width="196" height="30" fill="#bd4438" rx="0"/>
+  <rect x="440" y="460" width="0" height="30" fill="#2867a7" rx="0"/>
+  <text x="650" y="484" font-size="27" fill="#bd4438" font-weight="700" text-anchor="middle">35</text>
+  <text x="726" y="484" font-size="27" fill="#2867a7" font-weight="700" text-anchor="middle">0</text>
+  <text x="810" y="484" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">35</text>
+  <text x="877" y="471" font-size="21" fill="#152840" font-weight="400" text-anchor="start">Maturation and</text>
+  <text x="877" y="497" font-size="21" fill="#152840" font-weight="400" text-anchor="start">storage activation</text>
+  <rect x="45" y="517" width="1110" height="1.5" fill="#d7e2e9" rx="0"/>
+  <text x="45" y="567" font-size="21" fill="#435b71" font-weight="400" text-anchor="start">The globular-to-heart transition has the most shared changes. All 35 changes at the last transition are increases.</text>
+</svg>

@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Functions of shared orthogroups</title>
+  <desc id="desc">Counts for seven transition and direction combinations across eight functional categories.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#ffffff" rx="0"/>
+  <rect x="44" y="35" width="8" height="36" fill="#007e70" rx="3"/>
+  <text x="69" y="66" font-size="38" fill="#152840" font-weight="700" text-anchor="start">Functions of shared orthogroups</text>
+  <text x="45" y="109" font-size="24" fill="#435b71" font-weight="400" text-anchor="start">Number of shared orthogroups in each functional category</text>
+  <text x="45" y="178" font-size="21" fill="#435b71" font-weight="700" text-anchor="start">Transition</text>
+  <text x="211" y="178" font-size="21" fill="#435b71" font-weight="700" text-anchor="middle">Change</text>
+  <text x="326" y="178" font-size="19" fill="#435b71" font-weight="700" text-anchor="middle">TFs</text>
+  <text x="436" y="178" font-size="19" fill="#435b71" font-weight="700" text-anchor="middle">Hormones</text>
+  <text x="546" y="178" font-size="19" fill="#435b71" font-weight="700" text-anchor="middle">Cell wall</text>
+  <text x="656" y="155" font-size="19" fill="#435b71" font-weight="700" text-anchor="middle">Lipids and</text>
+  <text x="656" y="178" font-size="19" fill="#435b71" font-weight="700" text-anchor="middle">cutin</text>
+  <text x="766" y="155" font-size="19" fill="#435b71" font-weight="700" text-anchor="middle">Defense</text>
+  <text x="766" y="178" font-size="19" fill="#435b71" font-weight="700" text-anchor="middle">and stress</text>
+  <text x="876" y="178" font-size="19" fill="#435b71" font-weight="700" text-anchor="middle">ROS</text>
+  <text x="986" y="155" font-size="19" fill="#435b71" font-weight="700" text-anchor="middle">Secondary</text>
+  <text x="986" y="178" font-size="19" fill="#435b71" font-weight="700" text-anchor="middle">metabolism</text>
+  <text x="1096" y="155" font-size="19" fill="#435b71" font-weight="700" text-anchor="middle">Protein</text>
+  <text x="1096" y="178" font-size="19" fill="#435b71" font-weight="700" text-anchor="middle">turnover</text>
+  <g id="row-1">
+  <text x="45" y="221" font-size="21" fill="#152840" font-weight="600" text-anchor="start">Cal → Glo</text>
+  <text x="211" y="221" font-size="21" fill="#bd4438" font-weight="700" text-anchor="middle">Up</text>
+  <rect x="273" y="193" width="106" height="41" fill="#097570" rx="2"/>
+  <text x="326" y="222" font-size="23" fill="white" font-weight="700" text-anchor="middle">9</text>
+  <rect x="383" y="193" width="106" height="41" fill="#bce1d9" rx="2"/>
+  <text x="436" y="222" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">2</text>
+  <rect x="493" y="193" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="546" y="222" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="603" y="193" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="656" y="222" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="713" y="193" width="106" height="41" fill="#bce1d9" rx="2"/>
+  <text x="766" y="222" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">2</text>
+  <rect x="823" y="193" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="876" y="222" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="933" y="193" width="106" height="41" fill="#75c0b3" rx="2"/>
+  <text x="986" y="222" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">4</text>
+  <rect x="1043" y="193" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="1096" y="222" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  </g>
+  <g id="row-2">
+  <text x="45" y="266" font-size="21" fill="#152840" font-weight="600" text-anchor="start">Cal → Glo</text>
+  <text x="211" y="266" font-size="21" fill="#2867a7" font-weight="700" text-anchor="middle">Down</text>
+  <rect x="273" y="238" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="326" y="267" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="383" y="238" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="436" y="267" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="493" y="238" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="546" y="267" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="603" y="238" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="656" y="267" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="713" y="238" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="766" y="267" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="823" y="238" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="876" y="267" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="933" y="238" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="986" y="267" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="1043" y="238" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="1096" y="267" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  </g>
+  <g id="row-3">
+  <text x="45" y="311" font-size="21" fill="#152840" font-weight="600" text-anchor="start">Glo → Hrt</text>
+  <text x="211" y="311" font-size="21" fill="#bd4438" font-weight="700" text-anchor="middle">Up</text>
+  <rect x="273" y="283" width="106" height="41" fill="#003e3c" rx="2"/>
+  <text x="326" y="312" font-size="23" fill="white" font-weight="700" text-anchor="middle">13</text>
+  <rect x="383" y="283" width="106" height="41" fill="#bce1d9" rx="2"/>
+  <text x="436" y="312" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">2</text>
+  <rect x="493" y="283" width="106" height="41" fill="#bce1d9" rx="2"/>
+  <text x="546" y="312" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">2</text>
+  <rect x="603" y="283" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="656" y="312" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="713" y="283" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="766" y="312" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="823" y="283" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="876" y="312" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="933" y="283" width="106" height="41" fill="#98d1c7" rx="2"/>
+  <text x="986" y="312" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">3</text>
+  <rect x="1043" y="283" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="1096" y="312" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  </g>
+  <g id="row-4">
+  <text x="45" y="356" font-size="21" fill="#152840" font-weight="600" text-anchor="start">Glo → Hrt</text>
+  <text x="211" y="356" font-size="21" fill="#2867a7" font-weight="700" text-anchor="middle">Down</text>
+  <rect x="273" y="328" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="326" y="357" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="383" y="328" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="436" y="357" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="493" y="328" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="546" y="357" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="603" y="328" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="656" y="357" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="713" y="328" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="766" y="357" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="823" y="328" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="876" y="357" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="933" y="328" width="106" height="41" fill="#98d1c7" rx="2"/>
+  <text x="986" y="357" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">3</text>
+  <rect x="1043" y="328" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="1096" y="357" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  </g>
+  <g id="row-5">
+  <text x="45" y="401" font-size="21" fill="#152840" font-weight="600" text-anchor="start">Hrt → Tor</text>
+  <text x="211" y="401" font-size="21" fill="#bd4438" font-weight="700" text-anchor="middle">Up</text>
+  <rect x="273" y="373" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="326" y="402" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="383" y="373" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="436" y="402" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="493" y="373" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="546" y="402" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="603" y="373" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="656" y="402" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="713" y="373" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="766" y="402" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="823" y="373" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="876" y="402" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="933" y="373" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="986" y="402" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="1043" y="373" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="1096" y="402" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  </g>
+  <g id="row-6">
+  <text x="45" y="446" font-size="21" fill="#152840" font-weight="600" text-anchor="start">Hrt → Tor</text>
+  <text x="211" y="446" font-size="21" fill="#2867a7" font-weight="700" text-anchor="middle">Down</text>
+  <rect x="273" y="418" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="326" y="447" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="383" y="418" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="436" y="447" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="493" y="418" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="546" y="447" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="603" y="418" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="656" y="447" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="713" y="418" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="766" y="447" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="823" y="418" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="876" y="447" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="933" y="418" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="986" y="447" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="1043" y="418" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="1096" y="447" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  </g>
+  <g id="row-7">
+  <text x="45" y="491" font-size="21" fill="#152840" font-weight="600" text-anchor="start">Tor → Cot</text>
+  <text x="211" y="491" font-size="21" fill="#bd4438" font-weight="700" text-anchor="middle">Up</text>
+  <rect x="273" y="463" width="106" height="41" fill="#bce1d9" rx="2"/>
+  <text x="326" y="492" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">2</text>
+  <rect x="383" y="463" width="106" height="41" fill="#f0f4f7" rx="2"/>
+  <text x="436" y="492" font-size="23" fill="#647486" font-weight="400" text-anchor="middle">0</text>
+  <rect x="493" y="463" width="106" height="41" fill="#98d1c7" rx="2"/>
+  <text x="546" y="492" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">3</text>
+  <rect x="603" y="463" width="106" height="41" fill="#98d1c7" rx="2"/>
+  <text x="656" y="492" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">3</text>
+  <rect x="713" y="463" width="106" height="41" fill="#75c0b3" rx="2"/>
+  <text x="766" y="492" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">4</text>
+  <rect x="823" y="463" width="106" height="41" fill="#d9eee9" rx="2"/>
+  <text x="876" y="492" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">1</text>
+  <rect x="933" y="463" width="106" height="41" fill="#98d1c7" rx="2"/>
+  <text x="986" y="492" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">3</text>
+  <rect x="1043" y="463" width="106" height="41" fill="#bce1d9" rx="2"/>
+  <text x="1096" y="492" font-size="23" fill="#152840" font-weight="700" text-anchor="middle">2</text>
+  </g>
+  <text x="45" y="545" font-size="21" fill="#152840" font-weight="400" text-anchor="start">TFs are most frequent in early transitions. The final transition includes cell wall, lipid and protein turnover genes.</text>
+  <text x="45" y="578" font-size="20" fill="#435b71" font-weight="400" text-anchor="start">TFs = transcription factors. ROS = reactive oxygen species. Darker cells indicate higher counts.</text>
+</svg>

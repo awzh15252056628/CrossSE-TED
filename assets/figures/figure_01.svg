@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Analysis of somatic embryogenesis</title>
+  <desc id="desc">Five steps from expression matrices to functional annotation in Cm, Lc and Vv.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#ffffff" rx="0"/>
+  <rect x="44" y="35" width="8" height="36" fill="#007e70" rx="3"/>
+  <text x="69" y="66" font-size="38" fill="#152840" font-weight="700" text-anchor="start">Analysis of somatic embryogenesis</text>
+  <text x="45" y="111" font-size="25" fill="#435b71" font-weight="400" text-anchor="start">Shared changes in gene expression across three species</text>
+  <g id="step-1">
+  <path d="M193 187h137m-12 -10 12 10-12 10" stroke="#88a4ae" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="152" cy="187" r="29" fill="#007e70"/>
+  <text x="152" y="197" font-size="28" fill="white" font-weight="700" text-anchor="middle">1</text>
+  <text x="152" y="265" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">Expression</text>
+  <text x="152" y="296" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">matrices</text>
+  <text x="152" y="348" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">Read counts,</text>
+  <text x="152" y="378" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">CPM and FPKM</text>
+  <text x="152" y="408" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">5 stages ×</text>
+  <text x="152" y="438" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">3 replicates</text>
+  </g>
+  <g id="step-2">
+  <path d="M417 187h137m-12 -10 12 10-12 10" stroke="#88a4ae" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="376" cy="187" r="29" fill="#2867a7"/>
+  <text x="376" y="197" font-size="28" fill="white" font-weight="700" text-anchor="middle">2</text>
+  <text x="376" y="265" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">Orthogroup</text>
+  <text x="376" y="296" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">mapping</text>
+  <text x="376" y="348" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">Orthogroups.tsv</text>
+  <text x="376" y="378" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">and the list of</text>
+  <text x="376" y="408" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">single-copy</text>
+  <text x="376" y="438" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">orthogroups</text>
+  </g>
+  <g id="step-3">
+  <path d="M641 187h137m-12 -10 12 10-12 10" stroke="#88a4ae" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="600" cy="187" r="29" fill="#7d5596"/>
+  <text x="600" y="197" font-size="28" fill="white" font-weight="700" text-anchor="middle">3</text>
+  <text x="600" y="265" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">Differential</text>
+  <text x="600" y="296" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">expression</text>
+  <text x="600" y="348" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">Cal → Glo</text>
+  <text x="600" y="378" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">Glo → Hrt</text>
+  <text x="600" y="408" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">Hrt → Tor</text>
+  <text x="600" y="438" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">Tor → Cot</text>
+  </g>
+  <g id="step-4">
+  <path d="M865 187h137m-12 -10 12 10-12 10" stroke="#88a4ae" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="824" cy="187" r="29" fill="#ac542f"/>
+  <text x="824" y="197" font-size="28" fill="white" font-weight="700" text-anchor="middle">4</text>
+  <text x="824" y="265" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">Conserved</text>
+  <text x="824" y="296" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">changes</text>
+  <text x="824" y="348" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">Significant in</text>
+  <text x="824" y="378" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">all three species</text>
+  <text x="824" y="408" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">with the same</text>
+  <text x="824" y="438" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">direction of change</text>
+  </g>
+  <g id="step-5">
+  <circle cx="1048" cy="187" r="29" fill="#007e70"/>
+  <text x="1048" y="197" font-size="28" fill="white" font-weight="700" text-anchor="middle">5</text>
+  <text x="1048" y="265" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">Functional</text>
+  <text x="1048" y="296" font-size="27" fill="#152840" font-weight="700" text-anchor="middle">annotation</text>
+  <text x="1048" y="348" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">Lchi NR database</text>
+  <text x="1048" y="378" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">TFs, hormones,</text>
+  <text x="1048" y="408" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">cell walls and</text>
+  <text x="1048" y="438" font-size="22" fill="#435b71" font-weight="400" text-anchor="middle">maturation</text>
+  </g>
+  <rect x="45" y="481" width="1110" height="2" fill="#d7e2e9" rx="0"/>
+  <text x="45" y="525" font-size="23" fill="#152840" font-weight="400" text-anchor="start">The comparison covers Cm, Lc and Vv. Shared orthogroups are grouped by up- or downregulation.</text>
+  <text x="45" y="565" font-size="22" fill="#435b71" font-weight="400" text-anchor="start">An additional expression matrix is available for Liquidambar (Lf).</text>
+</svg>
