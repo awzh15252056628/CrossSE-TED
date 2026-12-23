@@ -1725,6 +1725,9 @@ renderModuleGrid();
 /* ===== Expression Query module (lazy per-species matrices, in-browser gunzip) ===== */
 (function(){
   const DATA_DIR = "expression_data/";
+  function matrixUrl(info){
+    return DATA_DIR + info.file + (info.sha256 ? "?v=" + info.sha256.slice(0, 12) : "");
+  }
   const EQ = { index:null, inited:false, loading:false, cache:{}, last:null };
   function $id(x){ return document.getElementById(x); }
   function setStatus(msg){ const el=$id("eqStatus"); if(el) el.textContent=msg; }
@@ -1735,7 +1738,7 @@ renderModuleGrid();
     if(EQ.inited || EQ.loading) return;
     EQ.loading = true;
     try{
-      const r = await fetch(DATA_DIR + "index.json", {cache:"force-cache"});
+      const r = await fetch(DATA_DIR + "index.json?v=a4f98096e7f4", {cache:"no-cache"});
       if(!r.ok) throw new Error("HTTP "+r.status);
       EQ.index = await r.json();
       const sel = $id("eqSpecies");
@@ -1764,7 +1767,7 @@ renderModuleGrid();
     const info = sp.metrics[metric];
     if(!info) throw new Error("No "+metric+" matrix for "+spId);
     setStatus("Loading "+sp.label+" "+metric.toUpperCase()+" ("+(info.gzBytes/1048576).toFixed(1)+" MB compressed) ...");
-    const r = await fetch(DATA_DIR + info.file, {cache:"force-cache"});
+    const r = await fetch(matrixUrl(info), {cache:"force-cache"});
     if(!r.ok) throw new Error("HTTP "+r.status+" for "+info.file);
     const buf = await r.arrayBuffer();
     setStatus("Decompressing "+sp.label+" "+metric.toUpperCase()+" ...");
@@ -1866,7 +1869,7 @@ renderModuleGrid();
     const sp = speciesInfo($id("eqSpecies").value); if(!sp) return;
     const links = ["fpkm","readcount","cpm"].filter(m=>sp.metrics[m]).map(m=>{
       const info = sp.metrics[m];
-      return `<a href="${DATA_DIR}${info.file}" download>${m.toUpperCase()} (${(info.gzBytes/1048576).toFixed(1)} MB)</a>`;
+      return `<a href="${matrixUrl(info)}" download>${m.toUpperCase()} (${(info.gzBytes/1048576).toFixed(1)} MB)</a>`;
     }).join("");
     el.innerHTML = "<strong>Full matrix download (.tsv.gz):</strong><br>"+links;
   }

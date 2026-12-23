@@ -1,6 +1,12 @@
 # CrossSE-TED publication-associated release v2026.08.03
 
 Release date: **2026-08-03**  
+## 2026-12-23 Hippeastrum expression data correction
+
+The read count matrix now has one column per sample, in the same order as the FPKM matrix. The CPM matrix was recalculated from the corrected counts. Both files match [Figshare version 5](https://doi.org/10.6084/m9.figshare.35151058.v5). The FPKM values are unchanged.
+
+The expression index, matrix inventory, Supplementary Table S6 and checksums now refer to the corrected files.
+
 ## Unified reporting scope
 
 - RNA-seq catalog: **1,097 unique runs, 46 exact NCBI ScientificName labels, and 82 BioProjects**.

@@ -388,7 +388,8 @@
                                                                           "L30_3"
                                                                       ],
                                                           "nGenes":  797697,
-                                                          "gzBytes":  8291363
+                                                          "gzBytes":  7567081,
+                                                          "sha256":  "ca42227bf39fef2a99e712b24b974ba56e10edc7997ce4bf698647e83db4a95e"
                                                       },
                                         "cpm":  {
                                                     "file":  "Hippeastrum_sp__cpm.tsv.gz",
@@ -407,7 +408,8 @@
                                                                     "L30_3"
                                                                 ],
                                                     "nGenes":  797697,
-                                                    "gzBytes":  8447405
+                                                    "gzBytes":  15518200,
+                                                    "sha256":  "ec3058eb9ae09571ee53e13016c4d34a09e0fe3357fc6a6a6c6757204d10e8fe"
                                                 }
                                     }
                     },
