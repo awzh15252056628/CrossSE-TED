@@ -550,7 +550,7 @@ function initDownloadCenter() {
   }
 }
 
-const pubmedState = {results: []};
+const pubmedState = {results: [], requestId: 0};
 
 function initPubMedSearch() {
   const species = [...new Set([
@@ -561,13 +561,45 @@ function initPubMedSearch() {
 }
 
 function buildPubMedTerm() {
-  const query = $("pubmedQuery").value.trim() || "somatic embryogenesis transcriptome";
-  const species = $("pubmedSpecies").value.trim();
+  const query = $("pubmedQuery").value.trim();
+  const species = $("pubmedSpecies").value;
   const year = Number($("pubmedYearStart").value || 0);
-  const parts = [`(${query})`];
-  if (species) parts.push(`("${species}"[Title/Abstract] OR "${species}"[All Fields])`);
+  // Keep the topic and plant scope mandatory even for custom or empty searches.
+  const parts = [];
+  const phrase = '"somatic embryogenesis"[tiab]';
+  const advanced = /["()[\]]|\b(?:AND|OR|NOT)\b/.test(query);
+  if (advanced) {
+    parts.push(`(${query})`);
+  } else {
+    // Do not let simple keywords match unrelated fields such as affiliations.
+    const keywords = query.replace(/\bsomatic\s+embryogenesis\b/i, " ");
+    if (keywords !== query) parts.push(phrase);
+    for (const word of keywords.match(/\S+/g) || []) parts.push(`${word}[tiab]`);
+  }
+  if (!parts.includes(phrase)) {
+    parts.push(`(${phrase} OR "somatic embryo"[tiab] OR "somatic embryos"[tiab])`);
+  }
+  if (species) {
+    parts.push(`("${species}"[tiab] OR "${species}"[mh])`);
+  } else {
+    // Newly published papers may not have MeSH terms yet.
+    const genera = new Set((DB.species || []).map(s => s.cn.split(" ")[0]));
+    const plants = ['"Plants"[mh]', 'plant*[tiab]', 'explant*[tiab]', 'auxin*[tiab]',
+      'callus[tiab]', 'calli[tiab]', 'embryogenic[tiab]', 'conifer*[tiab]', 'Arabidopsis[tiab]'];
+    for (const genus of genera) plants.push(`${genus}[tiab]`);
+    parts.push(`(${plants.join(" OR ")})`);
+  }
   if (year >= 1950) parts.push(`${year}:3000[pdat]`);
-  return parts.join(" AND ");
+  const excluded = ['"Humans"[mh]', '"Animals"[mh]', '"Neoplasms"[mh]', 'human[tiab]', 'humans[tiab]',
+    'cancer*[tiab]', 'tumor*[tiab]', 'tumour*[tiab]', 'carcinoma*[tiab]', 'neoplasm*[tiab]', 'oncolog*[tiab]'];
+  return `${parts.join(" AND ")} NOT (${excluded.join(" OR ")})`;
+}
+
+function keepPubMedRecord(item) {
+  // Screen the same records for display and export, including unindexed articles.
+  const text = [item.title, item.fulljournalname, item.source].join(" ");
+  const medical = /\b(?:humans?|patients?|mammalian|mice|mouse|rats?|cancers?|tumou?rs?|neoplas\w*|oncolo\w*|malignan\w*|metasta(?:sis|ses|tic)|\w*carcinoma\w*|sarcomas?|lymphomas?|leuka?emias?|melanomas?)\b/i;
+  return item.title && !medical.test(text);
 }
 
 function pubmedDoi(item) {
@@ -584,6 +616,8 @@ async function runPubMedSearch() {
   const retmax = Math.min(100, Math.max(1, Number($("pubmedRetMax").value || 20)));
   const apiKey = $("pubmedApiKey").value.trim();
   const term = buildPubMedTerm();
+  const requestId = ++pubmedState.requestId;
+  pubmedState.results = [];
   $("pubmedStatus").textContent = "Querying PubMed through NCBI E-utilities...";
   $("pubmedResults").innerHTML = "";
   try {
@@ -592,10 +626,10 @@ async function runPubMedSearch() {
     const searchRes = await fetch(`https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?${searchParams.toString()}`);
     if (!searchRes.ok) throw new Error(`PubMed esearch failed: ${searchRes.status}`);
     const searchJson = await searchRes.json();
+    if (requestId !== pubmedState.requestId) return;
     const ids = (searchJson.esearchresult && searchJson.esearchresult.idlist) || [];
     if (!ids.length) {
-      pubmedState.results = [];
-      $("pubmedStatus").textContent = "No PubMed records matched this query.";
+      $("pubmedStatus").textContent = "No plant somatic embryogenesis studies matched this query.";
       return;
     }
     const summaryParams = new URLSearchParams({db:"pubmed", retmode:"json", id:ids.join(","), tool:"PlantSEDB"});
@@ -603,10 +637,18 @@ async function runPubMedSearch() {
     const summaryRes = await fetch(`https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?${summaryParams.toString()}`);
     if (!summaryRes.ok) throw new Error(`PubMed esummary failed: ${summaryRes.status}`);
     const summaryJson = await summaryRes.json();
-    pubmedState.results = (summaryJson.result.uids || []).map(uid => ({uid, ...summaryJson.result[uid]}));
+    if (requestId !== pubmedState.requestId) return;
+    pubmedState.results = (summaryJson.result.uids || [])
+      .map(uid => ({uid, ...summaryJson.result[uid]}))
+      .filter(keepPubMedRecord);
+    // Keep PubMed's relevance order within each group.
+    const directMatch = item => /\bsomatic embry(?:ogenesis|os?)\b/i.test(item.title);
+    pubmedState.results.sort((a, b) => directMatch(b) - directMatch(a));
     renderPubMedResults();
-    $("pubmedStatus").textContent = `Found ${Number(searchJson.esearchresult.count || pubmedState.results.length).toLocaleString()} PubMed records; showing ${pubmedState.results.length}.`;
+    const total = Number(searchJson.esearchresult.count || ids.length).toLocaleString();
+    $("pubmedStatus").textContent = `PubMed found ${total} matches. Showing ${pubmedState.results.length} after screening.`;
   } catch (err) {
+    if (requestId !== pubmedState.requestId) return;
     $("pubmedStatus").textContent = `PubMed API request failed: ${err.message}. If the page is opened from file:// and the browser blocks the request, serve this HTML from localhost or deploy it on GitHub Pages.`;
   }
 }
@@ -1496,7 +1538,7 @@ const MODULE_META = [
   {id:"blast", title:"BLAST", desc:"Offline Smith-Waterman local alignment against subject FASTA records.", accent:"#0d7a8c", grad:"linear-gradient(135deg,#0b6c7d,#17a2b8)", icon:"align"},
   {id:"data", title:"Transcriptome Data", desc:"30 public FPKM / CPM / read-count matrices comprising 239 sample columns.", accent:"#0f8f6b", grad:"linear-gradient(135deg,#0f8f6b,#3aa981)", icon:"table"},
   {id:"sra", title:"Public RNA-seq", desc:"Curated public SRA runs with NCBI / ENA and BioProject links.", accent:"#2f6bff", grad:"linear-gradient(135deg,#2f6bff,#6aa1ff)", icon:"cloud"},
-  {id:"literature", title:"Literature", desc:"PubMed search linked to database species and RNA-seq datasets.", accent:"#c98a12", grad:"linear-gradient(135deg,#c98a12,#e6ad35)", icon:"book"},
+  {id:"literature", title:"Literature", desc:"Search PubMed for plant somatic embryogenesis studies by keyword or species.", accent:"#c98a12", grad:"linear-gradient(135deg,#c98a12,#e6ad35)", icon:"book"},
   {id:"figures", title:"Figure Gallery", desc:"32 integrated result figures, including all five publication-associated figures in vector and 600-dpi raster formats.", accent:"#d0416b", grad:"linear-gradient(135deg,#d0416b,#ef7396)", icon:"image"},
   {id:"downloads", title:"Download Center", desc:"Export matrix inventory, SRA links, project links and metadata.", accent:"#0d7a8c", grad:"linear-gradient(135deg,#0d7a8c,#14b0a0)", icon:"download"},
   {id:"expr-query", title:"Expression Query", desc:"Look up FPKM / read count / CPM for any gene across all samples from 10 taxa, with CSV / TSV export.", accent:"#7b3fe4", grad:"linear-gradient(135deg,#7b3fe4,#9d6bff)", icon:"chart"},
